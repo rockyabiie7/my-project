@@ -1,0 +1,32 @@
+[33mcommit 618242efd968517011b94ab7572fd9e46bbf6ac6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;33mtag: [m[1;33mv1.0[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: abhishek krishnan <kpagv1823@gmail.com>
+Date:   Wed Dec 2 16:18:05 2026 +0530
+
+    Changed heading by Developer B
+
+[33mcommit 0523ceba362b20438c40c80d38037749490ea6c1[m
+Merge: f25e21d 4c8f9ef
+Author: rockyabiie7 <kpagv1823@gmail.com>
+Date:   Wed Dec 2 14:43:52 2026 +0530
+
+    Merge pull request #1 from rockyabiie7/feature-about
+    
+    Added about page
+
+[33mcommit 4c8f9ef6a3c8386cbee44d5afdb0c91e568cf977[m[33m ([m[1;31morigin/feature-about[m[33m, [m[1;32mfeature-about[m[33m)[m
+Author: abhishek krishnan <kpagv1823@gmail.com>
+Date:   Wed Dec 2 13:02:36 2026 +0530
+
+    Added about page
+
+[33mcommit f25e21d7fc73e1deea603e0516efc30ce10f7f19[m[33m ([m[1;32mfeature-login[m[33m)[m
+Author: abhishek krishnan <kpagv1823@gmail.com>
+Date:   Wed Dec 2 11:53:23 2026 +0530
+
+    ADDED LOGIN PAGE
+
+[33mcommit 6c4f0ff5a2db7525614e26a686ecb97bc58f04df[m
+Author: abhishek krishnan <kpagv1823@gmail.com>
+Date:   Tue Dec 1 18:07:35 2026 +0530
+
+    My first Git commit
